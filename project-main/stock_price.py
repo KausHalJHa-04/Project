@@ -380,7 +380,7 @@ with header_col1:
 with header_col3:
     if st.button("🚪 Logout", key="logout_button"):
         logout()
-st.markdown("<h1 style='text-align: center; color: #4a8bfc;'>📈 Stock Price Predictor & 🤖 DoraFinance Assistant</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center; color: #4a8bfc;'>📈Stock price prediction with LSTM neural network </h1>", unsafe_allow_html=True)
 st.markdown("<div style='text-align: center; margin-bottom: 2rem; color: #a0a0a0;'>Your AI-powered financial analysis platform</div>", unsafe_allow_html=True)
 st.markdown("<hr style='margin: 2rem 0; height: 2px; background-color: #333; border: none;'>", unsafe_allow_html=True)
 
