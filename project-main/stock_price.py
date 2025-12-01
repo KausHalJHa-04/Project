@@ -117,7 +117,7 @@ def initialize_gemini(max_retries=3, retry_delay=5):
             ]
             
             # Initialize model
-            model = genai.GenerativeModel('gemini-1.5-flash')
+            model = genai.GenerativeModel('gemini-2.5-flash')
             logger.info("Gemini model initialized successfully")
             return model, safety_settings
             

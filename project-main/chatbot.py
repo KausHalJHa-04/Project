@@ -25,7 +25,7 @@ def initialize_gemini(max_retries=3, retry_delay=5):
                 return None
                 
             genai.configure(api_key=api_key)
-            model = genai.GenerativeModel('gemini-1.5-flash')
+            model = genai.GenerativeModel('gemini-2.5-flash')
             logger.info("Gemini model initialized successfully")
             return model
         except Exception as e:
